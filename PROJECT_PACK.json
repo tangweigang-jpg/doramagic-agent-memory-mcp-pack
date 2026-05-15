@@ -1,0 +1,32 @@
+{
+  "schema": "doramagic.github_pack.v1",
+  "version": "v1.0.0",
+  "slug": "agent-memory-mcp",
+  "upstream_repo": "Rumblingb/agent-memory-mcp",
+  "canonical_url": "https://doramagic.ai/zh/projects/agent-memory-mcp/",
+  "pack_type": "Agent Memory MCP Pack",
+  "outcome_promise": "Give AI coding hosts a verified agent-memory-mcp setup with boundary checks, memory isolation rules, and recovery steps for context window overflow failures.",
+  "relationship": "independent; not affiliated or endorsed unless explicitly stated",
+  "required_files": [
+    "README.md",
+    "README.zh-CN.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "00_QUICK_START.md",
+    "01_PROMPT_PREVIEW.md",
+    "02_AI_CONTEXT_PACK/README.md",
+    "03_PITFALL_LOG.md",
+    "04_BOUNDARY_RISK_CARD.md",
+    "05_HUMAN_MANUAL.md",
+    "06_EVALS/smoke_check.md",
+    "06_EVALS/boundary_check.md",
+    "06_EVALS/failure_check.md",
+    "SOURCE_MAP.md",
+    "DIFFERENTIATION.md",
+    "TEST_LOG.md",
+    "CHANGELOG.md",
+    "NOTICE",
+    "LICENSE"
+  ]
+}
+
