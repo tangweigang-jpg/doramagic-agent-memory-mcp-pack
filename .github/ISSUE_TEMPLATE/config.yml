@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Rumblingb/agent-memory-mcp issue tracker
+    url: https://github.com/Rumblingb/agent-memory-mcp/issues
+    about: Use the upstream repository for product bugs that are not caused by this pack.
+  - name: Doramagic project page
+    url: https://doramagic.ai/en/projects/agent-memory-mcp/
+    about: Read the structured manual and project resource page for this pack.
