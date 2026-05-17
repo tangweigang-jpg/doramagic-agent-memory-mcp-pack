@@ -1,4 +1,4 @@
-# agent-memory-mcp Doramagic Pack
+# Agent Memory MCP AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-15`
 
@@ -9,6 +9,8 @@ Pack version: `v1.0.0` · Last updated: `2026-05-15`
 Languages: English | [中文](./README.zh-CN.md)
 
 ## The Pain
+
+This is an independent AI context resource pack for Rumblingb/agent-memory-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 AI coding agents lose context mid-task. Memory bleeds across sessions. Context windows fill faster than expected, and when they overflow, the agent forgets what it was doing. Plain `AGENTS.md` files offer no recovery path when memory corrupts or isolation breaks.
 
@@ -27,11 +29,8 @@ Quick links:
 
 ## When This Helps
 
-Use this pack when you want an AI agent to work with Rumblingb/agent-memory-mcp and need:
-- Boundary checks before touching memory stores
-- Isolation rules that prevent cross-session contamination
-- Recovery steps when context window overflows mid-task
-- Verification that the tool actually works before trusting it
+Use this pack when you want an AI coding agent to understand the upstream project context, setup boundaries, common pitfalls, and verification steps before it edits files, installs dependencies, or claims the tool is ready.
+
 
 ## What You Get
 
