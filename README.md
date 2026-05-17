@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 ## The Pain
 
-This is an independent AI context resource pack for Rumblingb/agent-memory-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for Rumblingb/agent-memory-mcp: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 AI coding agents lose context mid-task. Memory bleeds across sessions. Context windows fill faster than expected, and when they overflow, the agent forgets what it was doing. Plain `AGENTS.md` files offer no recovery path when memory corrupts or isolation breaks.
 
