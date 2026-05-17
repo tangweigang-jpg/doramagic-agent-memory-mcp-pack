@@ -2,22 +2,24 @@
 
 ## About
 
-Description: Verified agent-memory-mcp pack: AGENTS.md, CLAUDE.md, evals, and pitfall recovery for AI coding agents.
+Description: Agent Memory MCP AI context pack for Claude Code, Codex, Cursor, and Aider: AGENTS.md, CLAUDE.md, prompts, evals, pitfalls, and verification notes for Rumblingb/agent-memory-mcp.
 
 Homepage: https://doramagic.ai/zh/projects/agent-memory-mcp/
 
 Topics:
 
-- agent-memory
+- agent-memory-mcp
+- ai-context-pack
 - ai-coding-agent
+- agents-md
 - claude-code
-- context-window
-- memory-management
+- codex
+- cursor
+- ai-agent
+- ai-infrastructure
 - mcp-server
-- memory-isolation
-- overflow-recovery
-- pitfall-log
-- memory-corruption
+- memory
+- python
 
 ## Interaction Settings
 
@@ -34,7 +36,7 @@ Social preview: upload-ready asset available at `assets/social-preview.svg`; rec
 ## Metadata Rationale
 
 - Name keeps the `doramagic-{project-slug}-pack` pattern.
-- Description stays within 100 characters and includes the upstream keyword, pack type, and user outcome.
-- Topics cover: upstream domain (agent-memory, mcp-server), agent host (claude-code, ai-coding-agent), capability (memory-isolation, context-window, overflow-recovery, pitfall-log, memory-corruption), and Doramagic brand.
-- Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signal.
-- Badges and low-pressure CTA improve first-impression trust and feedback conversion without turning the README into a landing page.
+- Description is unique per repository and frames the asset as a project-specific AI context pack, not a generic Doramagic backlink.
+- Topics combine upstream/project discovery terms with AI coding agent host terms.
+- Homepage points to the best currently available Doramagic project page for structured manual and SEO/GEO continuity.
+- Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signals.
